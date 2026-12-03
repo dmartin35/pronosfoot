@@ -3,3 +3,7 @@ Paris FC:Paris FC
 Nîmes:Nimes
 Saint-Etienne:St Etienne
 Le Mans FC:Le Mans
+RC Lens:Lens
+Havre AC:Le Havre
+FC Lorient:Lorient
+OGC Nice:Nice
