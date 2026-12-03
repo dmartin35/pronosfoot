@@ -7,3 +7,7 @@ RC Lens:Lens
 Havre AC:Le Havre
 FC Lorient:Lorient
 OGC Nice:Nice
+Toulouse FC:Toulouse
+AJ Auxerre:Auxerre
+AS Monaco:Monaco
+Angers SCO:Angers
